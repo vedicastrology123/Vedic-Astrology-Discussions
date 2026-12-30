@@ -1,6 +1,8 @@
 # Vedic-Astrology-Discussions
 Vedic Astrology Discussions
 
+Below are free astrology tools
+
 Horoscope and Free Predictions  - https://horoscope.stevehora.com/
 
 Learn Vedic Astrology - https://learn-astrology.stevehora.com/
